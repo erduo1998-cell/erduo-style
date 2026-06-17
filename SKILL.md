@@ -46,8 +46,7 @@ version: 1.0.0
 |------|----------|
 | `knowledge/erduo_stylebook.md` (39KB) | 需要深入了解某个维度的完整原型/法则/模板时 |
 | `knowledge/chinese_adaptation.md` (22KB) | 做中文平台内容时——所有英文模式的中文等效做法 |
-| `knowledge/narrative_handbook.md` (37KB) | 需要看 耳朵的具体案例分析（S2 产物，35 篇样本分析） |
-| `knowledge/s3_*.json` (7 files, 161KB) | 需要原始结构化数据时（一般不需要，stylebook 已整合） |
+| `knowledge/narrative_handbook.md` (37KB) | 需要看具体案例分析（35 篇样本的叙事模式深度分析） |
 
 ## 说服链（7 步引擎）
 
