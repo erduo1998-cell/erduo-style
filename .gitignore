@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (不开源语料)
+data/
+transcripts/
+*.m4a
+*.mp3
+*.wav
+
+# Temporary files
+*.log
+*.tmp
